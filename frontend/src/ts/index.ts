@@ -1,3 +1,4 @@
+import "./polyfills/crypto-random-uuid";
 // register signal tracking hook before any signals are created
 import "./dev/signal-tracker";
 
